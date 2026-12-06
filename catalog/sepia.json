@@ -27,13 +27,13 @@
     "ref_policy": "branch",
     "ref": "main",
     "enabled": true,
-    "last_synced_revision": "eb002d81b74e9a726394fd7422bed7071d6c28cc",
-    "last_synced_digest": "e438c6b12768fcaf3efde2b65a406f636d67dcae0b541c8ec5b2859c91f0253f",
+    "last_synced_revision": "c2d7c3d47bd5e4ab6bde0bcf78edd8a02526ef37",
+    "last_synced_digest": "71624e8a3b47a494c456e4c2e4b0b24765b0f333a5e869eb445c8c09ff4bcfde",
     "last_synced_license": {
       "path": "LICENSE",
       "sha256": "7d3d6cf8de8f5ffe1b161b86c35e7286cfacf7f55d17b2a5c52efdad21a79df3"
     },
-    "synced_at": "2026-12-05T01:46:41.403Z"
+    "synced_at": "2026-12-06T00:57:47.999Z"
   },
   "repository_url": "https://github.com/Nanako0129/sepia",
   "author": "Nanako Tsai",
