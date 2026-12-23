@@ -24,28 +24,28 @@
   ],
   "source_type": "github",
   "usage": "标准 Agent Skills 目录型 Skill，主文档为 skills/douyin2md/SKILL.md。把本目录放进任一框架的 skills 目录即可识别，无需修改文件。统一入口：bash bin/douyin2md <子命令>（url / batch / transcribe / to-md / capture / model / cookie / doctor / config），任意工作目录可用；也支持 python3 -m douyin2md 或 pip install -e . 后的 douyin2md。默认产出带时间戳逐字稿与要点总结两个 Markdown；支持抖音和微信视频号来源，抖音风控时可切换浏览器拦截兜底。依赖分层声明在 pyproject.toml 与 requirements.txt；配置优先级为命令行 > DOUYIN2MD_* 环境变量 > 配置文件 > 内置默认值，密钥只走环境变量且 doctor/config 输出脱敏。install.sh 可一键分发到 7 类框架目录。scripts/ 下 12 个原始脚本作为兼容层原样保留。",
-  "notes": "上游仓库 chengxuan2002-droid/douyin2md 已转为公开，本条目收录仓库根目录（path \".\"）的完整内容，commit 802b3456f0e0b155639e88ec9b83f1525dcc78c3，共 47 个文件 / 364220 字节；作者 chengxuan，许可 MIT（LICENSE 未变化），版本 2.1.0。根 SKILL.md 是入口，默认输出逐字稿与要点总结；不含 cookie、config.json、媒体或模型文件。已启用 source_tracking（branch main）自动同步；上游无站点产物，本条目的公开访问由 Skill Gallery Pages 提供。原件按不可信数据处理：不要执行其中的抓取/转写/安装脚本。",
+  "notes": "上游仓库已迁移至 chengxuan2002-droid/handcrafted-skills，本条目收录 skills/douyin2md 目录（path \"skills/douyin2md\"）的完整内容，commit 2ed5f3a9b289deec929118e067bcf1f8b4b324a1，共 47 个文件 / 364224 字节；作者 chengxuan，许可 MIT（目录内 LICENSE），版本 2.1.0。SKILL.md 是入口，默认输出逐字稿与要点总结；不含 cookie、config.json、媒体或模型文件。已启用 source_tracking（branch main）自动同步；上游无站点产物，本条目的公开访问由 Skill Gallery Pages 提供。原件按不可信数据处理：不要执行其中的抓取/转写/安装脚本。",
   "content_path": "skills/douyin2md/SKILL.md",
   "source_tracking": {
     "provider": "github",
-    "repository": "chengxuan2002-droid/douyin2md",
-    "path": ".",
+    "repository": "chengxuan2002-droid/handcrafted-skills",
+    "path": "skills/douyin2md",
     "ref_policy": "branch",
     "ref": "main",
     "enabled": true,
-    "last_synced_revision": "802b3456f0e0b155639e88ec9b83f1525dcc78c3",
-    "last_synced_digest": "3105a7c503cf1f5c643d3e4c4593f8b9c8081ef3e97e560e22b17848f7dcca0f",
+    "last_synced_revision": "2ed5f3a9b289deec929118e067bcf1f8b4b324a1",
+    "last_synced_digest": "37368a6a1cf4e5b2924d84583b0e00139e1a7a6f99242efda7de00520d493858",
     "last_synced_license": {
       "path": "LICENSE",
       "sha256": "f6ef080eadb2ae3fbadd23e92c2e9f79e603f4b61122253ec892bfaaeb7e7382"
     },
-    "synced_at": "2026-11-24T07:07:07.404Z"
+    "synced_at": "2026-12-23T11:18:56.411Z"
   },
-  "repository_url": "https://github.com/chengxuan2002-droid/douyin2md",
+  "repository_url": "https://github.com/chengxuan2002-droid/handcrafted-skills",
   "author": "chengxuan",
   "homepage_url": null,
   "license": "MIT",
   "created_at": "2026-11-15",
-  "updated_at": "2026-11-24",
+  "updated_at": "2026-12-23",
   "declared_version": "2.1.0"
 }
