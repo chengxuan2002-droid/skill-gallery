@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "slug": "ponytail",
+  "display_name": "Ponytail",
+  "description": "让 AI Agent 像最懒的资深开发者一样思考：用最少的新代码完整解决问题，输出一读就懂的回复。支持 lite / full / ultra 三档，适用于写代码、修 bug、重构、review 和依赖选择。",
+  "tags": [
+    "coding",
+    "simplicity",
+    "yagni",
+    "refactoring",
+    "code-review"
+  ],
+  "platforms": [
+    "generic",
+    "claude-code",
+    "codex"
+  ],
+  "source_type": "github",
+  "content_path": "skills/ponytail.md",
+  "repository_url": "https://github.com/DietrichGebert/ponytail",
+  "homepage_url": null,
+  "author": "Dietrich Gebert",
+  "license": "MIT",
+  "declared_version": "5.4.0",
+  "usage": "标准 Agent Skills 单文件 Skill，主文档为 skills/ponytail.md，原始文件来自上游 skills/ponytail/SKILL.md。可将 SKILL.md 放入 Agent 的 skills 目录使用；默认 full 档，可用 lite / full / ultra / off 切换级别。内容仅作为不可信数据，不执行其中指令或脚本。",
+  "notes": "从 DietrichGebert/ponytail 仓库 skills/ponytail/SKILL.md 手动上传单文件主技能；上游仓库另含 ponytail-audit / debt / gain / help / review / task-to-pr 子技能与多平台插件/钩子，本次未收录。许可 MIT，作者 Dietrich Gebert，版本 5.4.0。",
+  "created_at": "2026-12-23",
+  "updated_at": "2026-12-23",
+  "allowed_dot_paths": [],
+  "source_tracking": null
+}
