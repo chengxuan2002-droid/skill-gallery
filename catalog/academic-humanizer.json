@@ -34,13 +34,13 @@
     "ref_policy": "branch",
     "ref": "main",
     "enabled": true,
-    "last_synced_revision": "4055cde3ef36c60e2deffde5eb73a50bc0d27c64",
-    "last_synced_digest": "e5a5f8044a5bc0519b6ea0de7f2d8c71d86c651b6ff0129a1805161a85bdd967",
+    "last_synced_revision": "63e1582601e48ca227b47be447007ad321dd85e4",
+    "last_synced_digest": "28ba734dd9af9aea2a2ef681b8381375ee1c6d585a068ad22d85e476ee96c893",
     "last_synced_license": {
       "path": "LICENSE",
       "sha256": "95201f07cd5d4454f205a53a65337cbe00298a4d21a4e68a1fc516958e7cdaf9"
     },
-    "synced_at": "2026-12-11T09:43:30.456Z"
+    "synced_at": "2026-12-24T23:27:15.694Z"
   },
   "repository_url": "https://github.com/AIScientists-Dev/academic-humanizer",
   "author": "AIScientists-Dev",
